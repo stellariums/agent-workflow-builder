@@ -1,0 +1,4 @@
+interface:
+  display_name: "单 / 多 Agent 制造器"
+  short_description: "从需求生成并审查岗位卡、工作流、流程图、Profile 与多 Agent 接力"
+  default_prompt: "使用 $agent-workflow-builder 根据我已有的材料审查并补齐一个单 Agent 或多 Agent 工作流；如果信息不足，请一次只问我一个关键问题。"
